@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover creative DIY, upcycling and recycling projects. Turn everyday discarded materials into something beautiful with KB ReMake.">
+  <title>KB ReMake | Creative DIY & Upcycling</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #24372c;
+      background: #faf9f5;
+      line-height: 1.6;
+    }
+    header {
+      padding: 22px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #e8e7df;
+      background: #faf9f5;
+    }
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 29px;
+      font-weight: bold;
+      letter-spacing: -1px;
+      color: #244b36;
+    }
+    .logo span { color: #a5a17d; }
+    nav { display: flex; gap: 25px; }
+    nav a {
+      text-decoration: none;
+      color: #34483a;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav a:hover { color: #9a895e; }
+    .hero {
+      min-height: 570px;
+      padding: 90px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(20,38,27,.82), rgba(20,38,27,.12)),
+        url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1800&q=85") center/cover;
+      color: white;
+    }
+    .hero-content { max-width: 650px; }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      color: #e1d8b9;
+    }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(44px, 7vw, 76px);
+      line-height: 1.08;
+      font-weight: normal;
+      margin-bottom: 24px;
+    }
+    .hero p { max-width: 490px; font-size: 17px; color: #f0f0e9; }
+    .button {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 25px;
+      background: #e5dfc9;
+      color: #263b2d;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    section { padding: 85px 8%; }
+    .section-heading { text-align: center; margin-bottom: 45px; }
+    .section-heading small {
+      color: #9b8e67;
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+    h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(32px, 4vw, 45px);
+      font-weight: normal;
+      margin-top: 10px;
+    }
+    .intro {
+      max-width: 620px;
+      margin: 15px auto 0;
+      color: #74786f;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+    .project {
+      background: white;
+      border: 1px solid #ecebe4;
+    }
+    .project img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+      display: block;
+    }
+    .project-info { padding: 23px; }
+    .project-info small {
+      color: #998b61;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 10px;
+      font-weight: bold;
+    }
+    .project-info h3 {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      font-weight: normal;
+      margin: 8px 0;
+    }
+    .project-info p { color: #777b72; font-size: 14px; }
+    .categories { background: #eef0e8; }
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .category {
+      padding: 35px 25px;
+      background: #faf9f5;
+      text-align: center;
+      border: 1px solid #e4e6dc;
+    }
+    .category h3 {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      font-weight: normal;
+      margin-bottom: 8px;
+    }
+    .category p { font-size: 14px; color: #777b72; }
+    .about {
+      text-align: center;
+      max-width: 760px;
+      margin: auto;
+    }
+    .about p { color: #70766d; margin-top: 20px; }
+    footer {
+      background: #203b2c;
+      color: #f7f5ed;
+      padding: 35px 8%;
+      text-align: center;
+    }
+    footer p { font-size: 13px; color: #d2d9d0; margin-top: 8px; }
+    @media (max-width: 800px) {
+      header { flex-direction: column; gap: 18px; }
+      nav { flex-wrap: wrap; justify-content: center; gap: 13px; }
+      nav a { font-size: 10px; }
+      .hero { min-height: 480px; padding: 65px 7%; }
+      .grid, .category-grid { grid-template-columns: 1fr; }
+      section { padding: 65px 7%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">KB <span>ReMake</span></div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#projects">DIY PROJECTS</a>
+    <a href="#categories">CATEGORIES</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">CREATIVITY • REUSE • INSPIRE</div>
+      <h1>Turn Everyday Things Into Something Extraordinary.</h1>
+      <p>Discover inspiring DIY projects and creative ways to transform discarded materials into beautiful, useful creations.</p>
+      <a class="button" href="#projects">EXPLORE PROJECTS</a>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-heading">
+      <small>MADE WITH CREATIVITY</small>
+      <h2>Discover Our Projects</h2>
+      <p class="intro">Fresh ideas, clever transformations and inspiring creations made from everyday materials.</p>
+    </div>
+    <div class="grid">
+      <article class="project">
+        <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=85" alt="Creative home decor">
+        <div class="project-info">
+          <small>UPCYCLE & REUSE</small>
+          <h3>Creative Home Transformations</h3>
+          <p>Give forgotten objects a beautiful new purpose.</p>
+        </div>
+      </article>
+      <article class="project">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=85" alt="Garden DIY ideas">
+        <div class="project-info">
+          <small>GARDEN DIY</small>
+          <h3>Beautiful Garden Ideas</h3>
+          <p>Make your outdoor space more creative and inviting.</p>
+        </div>
+      </article>
+      <article class="project">
+        <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85" alt="DIY furniture">
+        <div class="project-info">
+          <small>DECOR & FURNITURE</small>
+          <h3>One-of-a-Kind Creations</h3>
+          <p>Turn simple materials into something special.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="categories" id="categories">
+    <div class="section-heading">
+      <small>FIND YOUR INSPIRATION</small>
+      <h2>Explore Categories</h2>
+    </div>
+    <div class="category-grid">
+      <div class="category">
+        <h3>DIY Projects</h3>
+        <p>Creative ideas you can make yourself.</p>
+      </div>
+      <div class="category">
+        <h3>Upcycle & Reuse</h3>
+        <p>Give old materials a new life.</p>
+      </div>
+      <div class="category">
+        <h3>Garden DIY</h3>
+        <p>Unique ideas for outdoor living.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div class="section-heading">
+        <small>OUR STORY</small>
+        <h2>Welcome to KB ReMake</h2>
+      </div>
+      <p>We believe that creativity has no limits. At KB ReMake, we share inspiring DIY, recycling and upcycling projects that turn ordinary discarded materials into extraordinary creations. Our mission is simple: create more, waste less and inspire everyone to see the potential in everyday things.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="logo" style="color:#f7f5ed;">KB <span>ReMake</span></div>
+  <p>CREATE MORE. WASTE LESS. MAKE IT YOURS.</p>
+  <p>© 2026 KB ReMake. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
